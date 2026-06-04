@@ -1,0 +1,41 @@
+{
+  "name": "bewerb-digital-pwa",
+  "version": "0.1.0",
+  "private": true,
+  "author": {
+    "name": "Thomas Raith"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "next": "16.2.7",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@headlessui/react": "^2.2.10",
+    "@heroicons/react": "^2.2.0",
+    "@tailwindcss/postcss": "^4",
+    "@types/js-cookie": "^3.0.6",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@yudiel/react-qr-scanner": "^2.6.0",
+    "babel-plugin-react-compiler": "1.0.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.7",
+    "formik": "^2.4.9",
+    "js-cookie": "^3.0.8",
+    "jwt-decode": "^4.0.0",
+    "qr-scanner": "^1.4.2",
+    "react-countdown": "^2.3.6",
+    "socket.io-client": "^4.8.3",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "yup": "^1.7.1"
+  }
+}
